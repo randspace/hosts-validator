@@ -4,7 +4,7 @@ A program to validate the hosts file. See [Wikipedia - hosts (file)](https://en.
 
 ## Download
 
-See [releases](https://github.com/randspace0/hosts-validator/releases)
+See [releases](https://github.com/randspace/hosts-validator/releases)
 
 ## License
 
